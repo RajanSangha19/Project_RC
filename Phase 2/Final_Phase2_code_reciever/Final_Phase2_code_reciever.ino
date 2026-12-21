@@ -2,10 +2,6 @@
 #include <sd_defines.h>
 #include <sd_diskio.h>
 
-#include <SD.h>
-#include <sd_defines.h>
-#include <sd_diskio.h>
-
 #include <SPI.h>
 #include <nRF24L01.h>
 #include <RF24.h>
